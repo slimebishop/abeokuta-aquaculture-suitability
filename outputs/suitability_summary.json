@@ -1,0 +1,19 @@
+{
+  "crs": "EPSG:32631",
+  "grid_shape": [
+    904,
+    925
+  ],
+  "pixel_size_m": [
+    30.69,
+    30.69
+  ],
+  "candidate_rasterized_km2": 417.42,
+  "suitable_km2": 324.32,
+  "suitable_ha": 32431.6,
+  "slope_pct_min": NaN,
+  "slope_pct_median": NaN,
+  "slope_pct_max": NaN,
+  "mask_pixels_0": 491858,
+  "mask_pixels_1": 344342
+}

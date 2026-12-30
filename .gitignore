@@ -4,10 +4,8 @@ __pycache__/
 *.pyo
 .DS_Store
 Thumbs.db
-data/raw/
-data/processed/*.tif
+cache/
+data/
 !outputs/*.html
 !outputs/*.png
 !outputs/*.json
-
-cache/
